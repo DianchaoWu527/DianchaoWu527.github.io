@@ -229,7 +229,7 @@ def footer(canvas, doc):
 
 output = ROOT / "cv.pdf"
 pdf = SimpleDocTemplate(str(output), pagesize=letter, rightMargin=45, leftMargin=45,
-                        topMargin=33, bottomMargin=43, title=f"{name} - Curriculum Vitae",
+                        topMargin=27, bottomMargin=37, title=f"{name} - Curriculum Vitae",
                         author=name, subject=f"Academic CV updated {DATE_LABEL}",
                         creator="scripts/build_cv.py (source: cv/index.html)", invariant=1)
 pdf.build(story, onFirstPage=footer, onLaterPages=footer)
