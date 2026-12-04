@@ -175,7 +175,7 @@ STYLES["small"] = ParagraphStyle("small-page-two", parent=STYLES["small"], leadi
 STYLES["title"] = ParagraphStyle("title-page-two", parent=STYLES["title"], leading=12,
                                  spaceAfter=1)
 STYLES["section"] = ParagraphStyle("section-page-two", parent=STYLES["section"],
-                                   spaceBefore=8, spaceAfter=5)
+                                   spaceBefore=6, spaceAfter=5)
 section = sections["directed-studies"]
 heading(section)
 story.append(p(inline(with_class(section, "cv-section-intro")[0]), "small"))
@@ -202,7 +202,7 @@ for row in with_class(section, "cv-honor-list")[0].findall("div"):
 honors = Table(honor_rows, colWidths=[WIDTH-150, 150])
 honors.setStyle(TableStyle([
     ("LEFTPADDING", (0,0), (-1,-1), 0), ("RIGHTPADDING", (0,0), (-1,-1), 0),
-    ("TOPPADDING", (0,0), (-1,-1), 0), ("BOTTOMPADDING", (0,0), (-1,-1), 1),
+    ("TOPPADDING", (0,0), (-1,-1), 0), ("BOTTOMPADDING", (0,0), (-1,-1), 0),
     ("VALIGN", (0,0), (-1,-1), "TOP"),
 ]))
 story.append(honors)
