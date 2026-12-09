@@ -175,7 +175,7 @@ STYLES["small"] = ParagraphStyle("small-page-two", parent=STYLES["small"], leadi
 STYLES["title"] = ParagraphStyle("title-page-two", parent=STYLES["title"], leading=12,
                                  spaceAfter=1)
 STYLES["section"] = ParagraphStyle("section-page-two", parent=STYLES["section"],
-                                   spaceBefore=6, spaceAfter=5)
+                                   spaceBefore=4, spaceAfter=4)
 section = sections["directed-studies"]
 heading(section)
 story.append(p(inline(with_class(section, "cv-section-intro")[0]), "small"))
